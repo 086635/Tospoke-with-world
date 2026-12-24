@@ -1,0 +1,16 @@
+[
+  {
+    "name": "nuwa-skill",
+    "url": "https://github.com/alchaincyf/nuwa-skill",
+    "revision": "c012a1adc62fe545d1d78119e75df0a96c12dd84",
+    "archive": "https://codeload.github.com/alchaincyf/nuwa-skill/tar.gz/c012a1adc62fe545d1d78119e75df0a96c12dd84",
+    "path": "vendor/nuwa-skill"
+  },
+  {
+    "name": "cheat-on-content",
+    "url": "https://github.com/XBuilderLAB/cheat-on-content",
+    "revision": "730f12e74dda4de6b3357ed1b5082e02d15d530d",
+    "archive": "https://codeload.github.com/XBuilderLAB/cheat-on-content/tar.gz/730f12e74dda4de6b3357ed1b5082e02d15d530d",
+    "path": "vendor/cheat-on-content"
+  }
+]

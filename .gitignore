@@ -1,0 +1,18 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+dist/
+data/
+*.sqlite*
+
+# Local configuration, credentials and runtime data
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.log
+Autoresearch-口播成稿-v7.txt
